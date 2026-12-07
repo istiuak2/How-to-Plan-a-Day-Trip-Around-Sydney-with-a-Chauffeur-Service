@@ -12,7 +12,7 @@ The Southern Highlands (approx. 1.5 to 2 hours each way) offer cool-climate wine
 With a full-day hire running 8 to 10 hours, the Blue Mountains and Southern Highlands give you the most time on the ground. Hunter Valley is a longer day due to the drive, so an early start matters.
 
 Step 2: Choose the Right Vehicle
-Most [chauffeur services in Sydney]([https://your-url-here.com](https://chauffeuredsolutions.com.au/) offer a range of vehicles: luxury sedans, spacious SUVs, and people movers for families or small groups.
+Most [chauffeur services in Sydney](https://chauffeuredsolutions.com.au/) offer a range of vehicles: luxury sedans, spacious SUVs, and people movers for families or small groups.
 For couples, a premium sedan is comfortable and quiet. Families travelling with children will generally need a larger SUV or people mover, with child seats available on request. Confirm child seat requirements when you book, as availability varies by operator.
 Most vehicles include air conditioning, bottled water, phone charging ports, and tinted windows, which makes a long day on the road considerably more comfortable.
 
